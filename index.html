@@ -1,1 +1,89 @@
-hello
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>메롱이다 — 오리</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans KR", "Helvetica Neue", Arial;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      background: linear-gradient(180deg, #f7fbff, #eaf3ff);
+      color: #333;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .text {
+      font-size: 3rem;
+      font-weight: 700;
+      letter-spacing: -1px;
+      transform: rotate(-6deg);
+      color: #ff4d6d;
+      text-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    }
+
+    .duck-wrapper {
+      width: 320px;
+      max-width: 90%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(16,24,40,0.08);
+    }
+
+    /* SVG will scale responsively */
+    svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .caption {
+      margin-top: 8px;
+      font-size: 0.95rem;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <div class="text">메롱이다</div>
+
+  <div class="duck-wrapper" role="img" aria-label="귀여운 오리 일러스트">
+    <!-- 간단한 오리 SVG (저해상도/데모용) -->
+    <svg viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg" aria-hidden="false" role="img">
+      <!-- 물 -->
+      <ellipse cx="320" cy="390" rx="260" ry="45" fill="#cfeeff"/>
+      <!-- 몸통 -->
+      <ellipse cx="370" cy="300" rx="170" ry="110" fill="#ffd85a"/>
+      <!-- 꼬리 -->
+      <path d="M520 280 q30 -10 40 -40 q-40 25 -60 30 z" fill="#ffc84a"/>
+      <!-- 날개 -->
+      <path d="M330 260 q80 -10 110 30 q-80 -10 -110 -30 z" fill="#ffcc66"/>
+      <!-- 목 -->
+      <ellipse cx="240" cy="220" rx="48" ry="74" fill="#ffd85a"/>
+      <!-- 머리 -->
+      <circle cx="220" cy="150" r="58" fill="#ffd85a"/>
+      <!-- 부리 -->
+      <path d="M265 170 q70 10 110 0 q10 -6 0 -14 q-45 -18 -110 0 z" fill="#ff9a2e"/>
+      <!-- 눈 -->
+      <circle cx="205" cy="140" r="10" fill="#1a1a1a"/>
+      <circle cx="200" cy="136" r="4" fill="#fff"/>
+      <!-- 다리 -->
+      <path d="M375 370 q10 30 30 30 q-10 -30 -30 -30 z" fill="#ff8a3d"/>
+      <path d="M430 370 q10 26 30 26 q-10 -26 -30 -26 z" fill="#ff8a3d"/>
+      <!-- 간단한 윤곽 -->
+      <path d="M200 95 q40 -20 96 0" fill="none" stroke="#e6b84f" stroke-width="6" stroke-linecap="round"/>
+    </svg>
+  </div>
+
+  <div class="caption">SVG로 그린 간단한 오리 일러스트입니다.</div>
+</body>
+</html>
